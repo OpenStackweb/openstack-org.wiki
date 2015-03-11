@@ -1,4 +1,4 @@
-View the Project on GitHub [/OpenStackweb/openstack-org](https://github.com/OpenStackweb/openstack-org)
+[View the Project on GitHub](https://github.com/OpenStackweb/openstack-org)
 
 [Download Zip File](https://github.com/OpenStackweb/openstack-org/archive/master.zip)
 
