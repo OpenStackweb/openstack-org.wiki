@@ -4,8 +4,6 @@
 
 [Download TAR Ball](https://github.com/OpenStackweb/openstack-org/tarball/master/)
 
-[View On GitHub](https://github.com/OpenStackweb/openstack-org)
-
 About
 
 Installation
