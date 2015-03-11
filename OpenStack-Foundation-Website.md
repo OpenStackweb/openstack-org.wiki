@@ -1,7 +1,9 @@
 View the Project on GitHub [/OpenStackweb/openstack-org](https://github.com/OpenStackweb/openstack-org)
 
 [Download Zip File](https://github.com/OpenStackweb/openstack-org/archive/master.zip)
+
 [Download TAR Ball](https://github.com/OpenStackweb/openstack-org/tarball/master/)
+
 [View On GitHub](https://github.com/OpenStackweb/openstack-org)
 
 About
